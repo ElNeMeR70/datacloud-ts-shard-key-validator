@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-shard-key-validator",
+  "version": "1.0.0",
+  "description": "Scores candidate database partition keys for cardinality and hot-partition skew.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
